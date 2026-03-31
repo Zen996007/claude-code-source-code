@@ -34,12 +34,25 @@ docs/
 │   └── [05-future-roadmap.md]                 # Future Roadmap — Numbat, KAIROS, voice mode, unreleased tools
 │
 └── zh/                                        # 中文
+    ├── [README.md]                            # 中文阅读索引
     ├── [01-遥测与隐私分析.md]                    # 遥测与隐私 — 收集了什么，为什么无法退出
     ├── [02-隐藏功能与模型代号.md]                # 隐藏功能 — 模型代号，feature flag，内外用户差异
     ├── [03-卧底模式分析.md]                     # 卧底模式 — 在开源项目中隐藏 AI 身份
     ├── [04-远程控制与紧急开关.md]                # 远程控制 — 托管设置，紧急开关，模型覆盖
-    └── [05-未来路线图.md]                       # 未来路线图 — Numbat，KAIROS，语音模式，未上线工具
+    ├── [05-未来路线图.md]                       # 未来路线图 — Numbat，KAIROS，语音模式，未上线工具
+    ├── [06-启动流程与Agent-Loop分析.md]          # 启动链路、QueryEngine、query.ts 主循环
+    ├── [07-源码总览与阅读路线图.md]              # 源码目录地图与建议阅读顺序
+    ├── [08-工具系统分析.md]                      # Tool 抽象、tools.ts、执行调度
+    ├── [09-权限系统与安全模型.md]                # 权限上下文、自动模式、危险命令约束
+    ├── [10-命令系统与REPL交互层.md]              # slash commands、REPL、交互控制面
+    ├── [11-MCP插件与Skill扩展体系.md]            # MCP、plugins、skills 的边界与汇合点
+    ├── [12-任务系统与多Agent协作.md]             # task、sub-agent、team、worktree
+    ├── [13-状态管理与会话持久化.md]              # AppState、transcript、compact、resume
+    └── [14-终端UI与渲染架构.md]                  # React/Ink 终端 UI 结构
 ```
+
+For Chinese readers, start here: [`docs/zh/README.md`](docs/zh/README.md).
+
 
 > Click any filename above to jump to the full report.
 
