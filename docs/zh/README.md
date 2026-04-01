@@ -27,6 +27,7 @@
 10. [15-核心文件逐行导读清单.md](./15-核心文件逐行导读清单.md)
 11. [16-Claude-Code架构总图-Mermaid.md](./16-Claude-Code架构总图-Mermaid.md)
 12. [17-从0到1复刻Claude-Code最小内核指南.md](./17-从0到1复刻Claude-Code最小内核指南.md)
+13. [18-Claude-Code配置与使用指南.md](./18-Claude-Code配置与使用指南.md)
 
 ---
 
