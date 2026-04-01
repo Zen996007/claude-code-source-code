@@ -48,7 +48,10 @@ docs/
     ├── [11-MCP插件与Skill扩展体系.md]            # MCP、plugins、skills 的边界与汇合点
     ├── [12-任务系统与多Agent协作.md]             # task、sub-agent、team、worktree
     ├── [13-状态管理与会话持久化.md]              # AppState、transcript、compact、resume
-    └── [14-终端UI与渲染架构.md]                  # React/Ink 终端 UI 结构
+    ├── [14-终端UI与渲染架构.md]                  # React/Ink 终端 UI 结构
+    ├── [15-核心文件逐行导读清单.md]              # 关键源码精读顺序与关注点
+    ├── [16-Claude-Code架构总图-Mermaid.md]       # Mermaid 架构总图与时序图
+    └── [17-从0到1复刻Claude-Code最小内核指南.md] # 最小可工作 coding agent 复刻路线
 ```
 
 For Chinese readers, start here: [`docs/zh/README.md`](docs/zh/README.md).
